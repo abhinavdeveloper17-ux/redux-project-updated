@@ -29,7 +29,7 @@ export default function App() {
                             <p>{prod.title}</p>
                         <p>₹{prod.price}</p>
                         <p>product in stock {prod.stock} </p>
-                        <button onClick={()=>{
+                        <button className='cart-btn' onClick={()=>{
                             let count=0
                             let ifFound= prodList.filter(prodn=>{
                                 return prodn.prod_name== prod.title;
