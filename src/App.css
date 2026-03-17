@@ -1,41 +1,57 @@
-*{
-    margin: 0;
-    padding: 0;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-.container{
-display: flex;
-flex-wrap: wrap;
-gap: 20px;
-padding: 20px;
+
+.container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.product {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: solid black 1px;
+  justify-content: center;
+  align-items: center;
+  height: 250px;
+  width: 300px;
+  gap: 12px;
+  border-radius: 12px;
+  overflow: hidden;
+  
+}
+.product:hover{
+  transform: scale(1.1);
+  transition: 0.3s;
 
 }
-.prodcrd{
-    border: 1px solid black;
-width: 200px;
-text-align: center;
-border-radius: 5px;
+.body {
+  background-color: #444;
 }
-.crditem{
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+.product img {
+  padding-top: 12px;
+  height: 100px;
+  width: 100px;
 }
-.card-img{
-    height: 120px;
-    width: 100%;
-    object-fit: cover;
+.product button {
+  background-color: #222;
+  color: white;
+  padding: 12px 0px;
+  width: 100%;
+  cursor: pointer;
 }
-.cart-btn{
-   margin-top: 8px;
-   padding: 6px 10px;
-   width: 100%;
-cursor: pointer;
-    border: none;
-    color: white;
-    background: #000;
+.product button:hover {
+  background-color: #555;
+ 
 }
-.cart-btn:hover{
-    background: rgb(255, 255, 255);
-    color: #000;
-cursor: pointer;
+.red {
+  color: red;
+}
+
+.green {
+  color: green;
 }
